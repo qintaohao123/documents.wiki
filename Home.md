@@ -1,3 +1,3 @@
-Welcome to the documents wiki!
-ruby onRails:
+
+## ruby onRails:
 json api:   http://jsonapi.org/
