@@ -13,6 +13,9 @@ http://cpettitt.github.io/project/dagre-d3/latest/demo/tcp-state-diagram.html  �
 
 http://www.jointjs.com/demos/javascript-ast   example:  http://www.jointjs.com/demos  
 
+## # 可编辑的拓扑图（key words:Graph Editor js）
+http://bl.ocks.org/rkirsling/5001347    可以删除，添加元素和连线；
+
 ## 添加右键菜单
 https://github.com/wrdieter/jquery_context_menu-rails
 
