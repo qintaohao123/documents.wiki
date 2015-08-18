@@ -10,4 +10,4 @@ tips: in using java.
 
 2) using Buffered Stream to make a program more efficient;
 
-3) 
+3) 函数参数，基本类型传值，对象类型传引用
