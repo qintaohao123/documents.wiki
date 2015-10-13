@@ -5,5 +5,6 @@ http://jinnianshilongnian.iteye.com/blog/1752171
 
 
 jsp中文乱码
+
 <%@ page language="java" contentType="text/html; charset=UTF-8"
  pageEncoding="UTF-8"%>
