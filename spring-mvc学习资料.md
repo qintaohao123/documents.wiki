@@ -9,3 +9,6 @@ jsp中文乱码
 
 <%@ page language="java" contentType="text/html; charset=UTF-8"
  pageEncoding="UTF-8"%>
+
+js面向对象编程资料
+http://www.ruanyifeng.com/blog/2010/05/object-oriented_javascript_encapsulation.html
