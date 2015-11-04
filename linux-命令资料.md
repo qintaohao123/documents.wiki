@@ -1,0 +1,1 @@
+http://www.cyberciti.biz/faq/vi-show-line-numbers/
