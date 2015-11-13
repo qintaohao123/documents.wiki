@@ -16,3 +16,6 @@ http://www.ruanyifeng.com/blog/2010/05/object-oriented_javascript_encapsulation.
 
 js书籍：
 javascript权威指南
+
+前端库搜索引擎：
+http://www.uibox.in/
