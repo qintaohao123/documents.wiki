@@ -14,4 +14,6 @@ ls：
 
 查看文件类型： file,
 
-查看文件内容的命令：cat、 more、 less 
+查看文件全部内容的命令：cat、 more、 less 
+
+查看文件部分的内容：tail -c -n
